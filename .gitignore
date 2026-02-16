@@ -1,10 +1,7 @@
-
 __pycache__/
-*.pyc
-
-venv/
-env/
-.env
-
+*.py[cod]
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
+uploads/
